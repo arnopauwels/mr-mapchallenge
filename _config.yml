@@ -28,6 +28,7 @@ baseurl: /mr-mapchallenge/ # the subpath of your site, e.g. /blog
 url: https://arnopauwels.github.io # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: marineregions
 #github_username:  jekyll
+show_excerpts: true
 
 # Build settings
 theme: minima
