@@ -18,10 +18,11 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Marine Regions \#30DayMapChallenge
+title: >-
+  Marine Regions #30DayMapChallenge
 #email: your-email@example.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Collection of the maps created by the Marine Regions team for the [\#30DayMapChallenge](https://30daymapchallenge.com/) 2026.
+  Collection of the maps created by the Marine Regions team for the 30 Day Map Challenge 2026.
 baseurl: /mr-mapchallenge/ # the subpath of your site, e.g. /blog
 url: https://arnopauwels.github.io # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: marineregions
