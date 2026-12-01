@@ -1,0 +1,7 @@
+---
+layout: post
+title:  "Day 6: Vintage"
+date:   2026-11-06
+categories: Maps
+---
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7524470508084461569" height="791" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
