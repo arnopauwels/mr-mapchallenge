@@ -1,0 +1,9 @@
+---
+layout: post
+title:  "Day 15: Inside out"
+date:   2026-11-15
+categories: Maps
+---
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:qrkikjfpm3nsf554z4bmwbgp/app.bsky.feed.post/3n2dmjkl7pb2v" data-bluesky-cid="bafyreib5zswbndf2x5vjwyffrrwiar4wd6s6gl3p7ndbejubhfoi3xjztq" data-bluesky-embed-color-mode="system"><p lang="">#30DayMapChallenge | Day 15: Inside out
+Welcome to the Black Continent! 🌐 
+This map was created using GEBCO&#x27;s bathymetry data and Marine Regions&#x27; Maritime Boundaries dataset (www.marineregions.org). The traditional colour scheme was flipped, and maritime boundaries became terrestrial boundaries.<br><br><a href="https://bsky.app/profile/did:plc:qrkikjfpm3nsf554z4bmwbgp/post/3n2dmjkl7pb2v?ref_src=embed">[image or embed]</a></p>&mdash; Marine Regions (<a href="https://bsky.app/profile/did:plc:qrkikjfpm3nsf554z4bmwbgp?ref_src=embed">@marineregions.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:qrkikjfpm3nsf554z4bmwbgp/post/3n2dmjkl7pb2v?ref_src=embed">09:41 · Nov 15, 2026</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>

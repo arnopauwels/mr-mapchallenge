@@ -1,0 +1,11 @@
+---
+layout: post
+title:  "Day 29: Raster"
+date:   2026-11-29
+categories: Maps
+---
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:qrkikjfpm3nsf554z4bmwbgp/app.bsky.feed.post/3n3h2tnghr224" data-bluesky-cid="bafyreify74cksxa7zvvbml5djz355jo6d2nxkr44aglan7l2akppmtm2sq" data-bluesky-embed-color-mode="system"><p lang="en">#30DayMapChallenge | Day 29: Raster
+
+Did you know Earth&#x27;s longest mountain range runs mostly underwater?
+
+This map is centered on the Mid-Atlantic ridge, created using GEBCO&#x27;s global bathymetry grid. Features from the Marine Regions gazetteer highlight parts where the ridge surfaces.<br><br><a href="https://bsky.app/profile/did:plc:qrkikjfpm3nsf554z4bmwbgp/post/3n3h2tnghr224?ref_src=embed">[image or embed]</a></p>&mdash; Marine Regions (<a href="https://bsky.app/profile/did:plc:qrkikjfpm3nsf554z4bmwbgp?ref_src=embed">@marineregions.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:qrkikjfpm3nsf554z4bmwbgp/post/3n3h2tnghr224?ref_src=embed">12:00 · Nov 29, 2026</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
