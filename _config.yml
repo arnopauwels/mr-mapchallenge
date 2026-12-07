@@ -25,7 +25,6 @@ description: >- # this means to ignore newlines until "baseurl:"
   Collection of the maps created by the Marine Regions team for the 30 Day Map Challenge 2026.
 baseurl: /mr-mapchallenge/ # the subpath of your site, e.g. /blog
 url: https://arnopauwels.github.io # the base hostname & protocol for your site, e.g. http://example.com
-logo: /assets/images/MarineRegions_logo.png
 twitter_username: marineregions
 #github_username:  jekyll
 #show_excerpts: true
