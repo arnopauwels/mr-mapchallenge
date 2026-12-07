@@ -1,0 +1,8 @@
+---
+layout: post
+title:  "Day 7: 10 minute map"
+date:   2026-11-07
+categories: Maps
+---
+
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7524860142606028800" height="792" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>

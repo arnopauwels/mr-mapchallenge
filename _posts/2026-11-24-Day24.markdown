@@ -1,0 +1,8 @@
+---
+layout: post
+title:  "Day 24: Network"
+date:   2026-11-24
+categories: Maps
+---
+
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7530915171385413632" height="1024" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>

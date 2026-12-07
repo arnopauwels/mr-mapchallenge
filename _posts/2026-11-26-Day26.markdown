@@ -1,0 +1,8 @@
+---
+layout: post
+title:  "Day 26: Water"
+date:   2026-11-26
+categories: Maps
+---
+
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7531344789460459522" height="897" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
