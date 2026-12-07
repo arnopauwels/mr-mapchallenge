@@ -22,11 +22,11 @@ title: >-
   Marine Regions #30DayMapChallenge
 #email: your-email@example.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Collection of the maps created by the Marine Regions team for the 30 Day Map Challenge 2026.
+  A collection of maps created by the Marine Regions team for the 30 Day Map Challenge 2026.
 baseurl: /mr-mapchallenge/ # the subpath of your site, e.g. /blog
 url: https://arnopauwels.github.io # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: marineregions
-bluesky_username: marineregions.bsky.social
+bluesky_username: marineregions
 #github_username:  jekyll
 #show_excerpts: true
 show_content: true
